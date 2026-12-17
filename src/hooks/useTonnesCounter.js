@@ -14,8 +14,8 @@ const BASE_TONNES = 37.5;
 // value stays frozen at its value at PAUSE_START. The paused period does not
 // count as operating time, so when the window ends the counter continues
 // from the same value (it does not jump forward).
-const PAUSE_START = "2026-10-17 12:00";
-const PAUSE_END = "2026-11-16 12:00";
+const PAUSE_START = "2026-12-17 11:20";
+const PAUSE_END = "2027-02-01 00:00";
 
 function parsePragueDate(str) {
   const [datePart, timePart] = str.split(" ");
